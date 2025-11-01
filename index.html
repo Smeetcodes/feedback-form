@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feedback System</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+  <h1>Feedback System</h1>
+
+  <section id="overallFeedback">
+    <h2>Overall Feedback</h2>
+    <div id="starCounts">
+      <div>★★★★★ - <span id="count5">0</span></div>
+      <div>★★★★ - <span id="count4">0</span></div>
+      <div>★★★ - <span id="count3">0</span></div>
+      <div>★★ - <span id="count2">0</span></div>
+      <div>★ - <span id="count1">0</span></div>
+    </div>
+  </section>
+
+  <hr>
+
+  <section id="feedbackFormSection">
+    <h2>Feedback Form</h2>
+    <form id="feedbackForm">
+      <label for="name">Name:</label><br>
+      <input type="text" id="name" name="name"><br><br>
+
+      <label for="rating">Select number of stars:</label><br>
+      <select id="rating" name="rating">
+        <option value="">Select</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+      </select><br><br>
+
+      <button type="submit">Submit</button>
+    </form>
+    <p id="message"></p>
+  </section>
+
+  <section id="allFeedbackSection">
+    <h2>All Feedback</h2>
+    <div id="feedbackList"></div>
+  </section>
+
+  <script src="index.js"></script>
+</body>
+</html>
